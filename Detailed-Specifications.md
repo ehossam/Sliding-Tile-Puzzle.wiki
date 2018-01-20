@@ -1,6 +1,6 @@
-# The UI specifications
+## The UI specifications
 
-## For both Modes
+### For both Modes
 
 1. two buttons to select math mode vs. number mode
 2. a board of 5x5 tiles
@@ -9,7 +9,7 @@
 5. a timer
 6. an exit/stop button
 
-## Additional for Math Mode
+### Additional for Math Mode
 
 1. a screen where new players register their names and old players enter their names
 2. a button to see the top five scores
@@ -17,7 +17,7 @@
 	if two player-mode is selected:  
 		two buttons to choose between basic and cutthroat modes.
 
-# Math Mode requirements
+## Math Mode requirements
 
 1. an algorithm to generate a solvable puzzle (with numbers and binary operators)
 2. Validate the user’s formulated output (after the timer ends I think)
@@ -30,7 +30,7 @@
 8. For the cutthroat mode: we need to synchronize between the two devices to prevent any repetitions of equations.
 9. allow multiple rounds for the two players mode and store who wins each round with the associated score.
  
-# Number Mode requirements
+## Number Mode requirements
 
 1. an algorithm to generate a solvable puzzle (with numbers 1-24)
 2. an algorithm to order the tiles
